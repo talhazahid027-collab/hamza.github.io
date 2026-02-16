@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Contact Me | Hamza</title>
+  <style>* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.contact {
+  align-items: center;
+}
+
+.contact-container {
+  max-width: 1000px;
+  background: #ffffff;
+  display: flex;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.2);
+}
+
+/* Left Side */
+.contact-info {
+  width: 50%;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  color: #fff;
+  padding: 50px;
+}
+
+.contact-info h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+.contact-info p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin-bottom: 30px;
+}
+
+.info-box {
+  display: flex;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.info-box span {
+  font-size: 20px;
+  margin-right: 10px;
+  margin-bottom: 30px;
+}
+
+/* Right Side */
+.contact-form {
+  width: 50%;
+  padding: 50px;
+}
+
+.contact-form h3 {
+  font-size: 26px;
+  margin-bottom: 20px;
+  color: #007bff;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+}
+
+.contact-form textarea {
+  resize: none;
+  height: 120px;
+}
+
+.contact-form button {
+  width: 100%;
+  padding: 12px;
+  background: linear-gradient(135deg, #007bff, #00c6ff);
+  border-radius: 2px;
+  color: #fff;
+  font-size: 18px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.contact-form button:hover {
+  background: linear-gradient(135deg, #064383, #00c6ff);
+ }
+/* Responsive */
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+
+  .contact-info,
+  .contact-form {
+    width: 100%;
+  }
+}
+/* Floating Label Inputs */
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group input,
+.input-group textarea {
+  width: 100%;
+  padding: 14px 12px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  font-size: 14px;
+  background: transparent;
+  transition: 0.3s;
+}
+
+/* Label Style */
+.input-group label {
+  position: absolute;
+  top: 35%;
+  left: 12px;
+  color: #777;
+  font-size: 14px;
+  pointer-events: none;
+  transform: translateY(-50%);
+  transition: 0.3s;
+  background: #fff;
+  padding: 0 6px;
+}
+
+/* On Focus OR Filled */
+.input-group input:focus,
+.input-group textarea:focus {
+  border-color: #007bff;
+}
+
+.input-group input:focus + label,
+.input-group input:valid + label,
+.input-group textarea:focus + label,
+.input-group textarea:valid + label {
+  top: -8px;
+  font-size: 12px;
+  color: #007bff;
+}
+
+</style>
+</head>
+<body>
+
+  <section class="contact">
+    <div class="contact-container">
+
+      <!-- Left Side -->
+      <div class="contact-info">
+        <h2>Let’s Work Together</h2>
+        <p>
+          Have a project in mind or want a professional website?
+          Feel free to contact me. I usually reply within 24 hours.
+        </p>
+
+        <div class="info-box">
+          <span>📧</span>
+          <p>hamza@example.com</p>
+        </div>
+
+        <div class="info-box">
+          <span>📞</span>
+          <p>+92 3XX XXXXXXX</p>
+        </div>
+
+        <div class="info-box">
+          <span>📍</span>
+          <p>Pakistan</p>
+        </div>
+      </div>
+
+      <!-- Right Side -->
+      <div class="contact-form">
+        <h3>Send a Message</h3>
+
+       <div class="input-group">
+  <input type="text" required>
+  <label>Your Name</label>
+</div>
+
+<div class="input-group">
+  <input type="email" required>
+  <label>Your Email</label>
+</div>
+
+<div class="input-group">
+  <textarea required></textarea>
+  <label>Your Message</label>
+</div>
+        <button type="submit" id="button">
+            Send Request
+        </button>
+     </div>
+    </div>
+  </section>
+
+</body>
+</html>
